@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "Gantthesis",
-  "short_name": "Gantthesis",
+  "name": "GantThesis",
+  "short_name": "GantThesis",
   "description": "Planification doctorale / Doctoral planning",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f6f4",
-  "theme_color": "#315f55",
+  "theme_color": "#254e47",
   "icons": [
     {
       "src": "./icon.svg",
