@@ -1,4 +1,4 @@
-const CACHE='gantthesis-v3.0.2';
+const CACHE='gantthesis-v3.0.3';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.svg','./icon-512.svg'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('gantthesis-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));
